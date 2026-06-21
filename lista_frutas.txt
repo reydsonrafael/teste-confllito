@@ -1,6 +1,7 @@
 banana
 Pêra
 maça
-
 morango
 abacaxi
+manga
+
