@@ -3,3 +3,4 @@ Pêra
 maça
 
 morango
+manga(adicionei essa na nova branch)
